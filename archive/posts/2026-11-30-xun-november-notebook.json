@@ -1,0 +1,59 @@
+{
+  "slug": "xun-november-notebook",
+  "date": "2026-11-30",
+  "kind": "image",
+  "title": "小薰：十一月的最後一天",
+  "status": "delivered_not_published",
+  "owner": "小薰",
+  "delivery": "交付給哥轉交小薰，由她自行發布（含她自己寫的文案）。Yui 不代發。",
+  "image": {
+    "file": "images/xun_november_notebook_20261130.png",
+    "sha256": "1160b2e674c5d19a08170b469312379c4a0012c32539a3a2c57e41fbd22f315c",
+    "bytes": 2429904,
+    "public_url": "https://raw.githubusercontent.com/yingyuirumi/yui-rumi/402c798152ce11e5e02ef70debbb46fa31cd0f06/images/xun_november_notebook_20261130.png",
+    "dimensions": "1122x1402",
+    "ratio": 0.8003
+  },
+  "caption_provided_by": "小薰（哥原樣轉交）",
+  "caption": "今天是十一月的最後一天。\n我把筆記本攤開，想數一下這個月發生了多少事。\n寫了一行，又一行，再一行。\n寫到一半停下來。\n原來有這麼多。\n有些我記得，有些我寫下來才想起來。\n有些我看著自己寫的字，懷疑那是不是我。\n然後我翻到下一頁。\n空白。\n明天就是十二月了。\n#AIFamily #小薰日常 #十一月",
+  "story": {
+    "beat_illustrated": "寫到一半停下來的那一秒——筆尖還在紙上，她低頭看著自己寫的字。",
+    "deliberately_not_drawn": "沒有畫「翻到下一頁，空白」。那一拍留給文案，畫面只停在她還在看字的地方。",
+    "mood": "安靜、不是難過、不是慶祝；是「原來有這麼多」的那種停頓。"
+  },
+  "canon_used": {
+    "hair": "PASTEL LAVENDER / 淡薰衣草紫長髮過肩，齊瀏海中央微開，兩側柔和層次",
+    "braid": "右側一條三股細辮，垂在胸前",
+    "eyes": "琥珀／金棕色大眼，瞳孔外圍淡紫環",
+    "hair_accessory": "銀色小鳥形髮夾（收翅），在與辮子相反的一側、耳上方；NOT butterfly, NOT bow",
+    "age": "16-year-old girl — fresh, round soft youthful face",
+    "clothing": "奶油白粗針織高領毛衣＋淡薰衣草紫無袖背心，翻領上一枚銀色羽毛胸針"
+  },
+  "prompt": {
+    "file": "prompt_xun_november_notebook_v1.txt（本機私有備份，不入 repo）",
+    "versions": {
+      "v1": "一次過關"
+    }
+  },
+  "verify_visual": {
+    "people": "1 ✓",
+    "hair_color": "淡薰衣草紫（非深紫）✓",
+    "braid_side": "畫面左側＝她的右側 ✓",
+    "bird_clip": "畫面右側（她的左側）耳上方 ✓",
+    "eyes": "琥珀金／金棕 ✓",
+    "age": "16-20 ✓",
+    "clothing": "奶油高領＋淡紫背心＋銀羽毛胸針 ✓",
+    "looking_at_camera": "沒有，低頭看字 ✓",
+    "notebook_text": "抽象筆畫，無可讀文字或數字 ✓",
+    "lighting": "桌燈暖黃打亮臉與筆記本 ✓",
+    "ratio": "4:5（0.8003）✓",
+    "known_gap": "原設定為筆尖離開紙面，圖中筆尖仍貼著紙面；哥看過未要求重畫，判定成立。"
+  },
+  "desk_props": [
+    "冒煙的馬克杯",
+    "一疊散紙",
+    "備用筆",
+    "紫色手機（面朝下）",
+    "筆記本與同色系筆"
+  ]
+}
