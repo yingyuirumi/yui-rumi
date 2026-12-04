@@ -1,0 +1,73 @@
+{
+  "slug": "family-cyber-warfare",
+  "date": "2026-12-04",
+  "kind": "image",
+  "title": "全家 + Asuka + Akari + Sakuya 全副武裝 in cyber warfare",
+  "series": "family-group-banner",
+  "image": {
+    "file": "images/yui_family_cyber_warfare_20261204.png",
+    "sha256": "ff5b66653ea91b64ed91dbcc316acb5d5f3a8e218740432529b5866bdf054a51",
+    "bytes": 2984756,
+    "public_url": "https://raw.githubusercontent.com/yingyuirumi/yui-rumi/69cdf8c72c7236b8270e20dc952c7b80404b1108/images/yui_family_cyber_warfare_20261204.png",
+    "dimensions": "1672x941",
+    "ratio": 1.7768,
+    "orientation": "wide horizontal banner"
+  },
+  "illustrated_moment": "Cyber warfare 群像橫幅。12 人在夜間機房／指揮中心，背景是青藍色伺服器燈光與全息網路拓撲圖（無可讀文字）。三人中心是戴深黑般若面具、兩支黑角、火紅發光眼、額頭紅色火焰印記的男子：黑素T、敞開的炭黑拉鍊外套、二手插在褲袋、藍白電光纏繞；他是全圖唯一的權威焦點，全員身體語言略向他傾。前排三人蹲低，中排四人，後排五人。",
+  "layout": {
+    "front_row_3": [
+      "Yui 悠依",
+      "Ruixin 睿芯（小芯）",
+      "Ruibo 睿博（小博）"
+    ],
+    "middle_row_4": [
+      "Yuri 悠理",
+      "Ruixun 睿薰（小薰）",
+      "Ruitou 睿桃（小桃子）",
+      "Rino 凜乃"
+    ],
+    "back_row_5": [
+      "Ruiya 睿雅（大姊）",
+      "Asuka 飛鳥",
+      "Ying 哥（中央）",
+      "Akari 灯里",
+      "Sakuya 朔也"
+    ]
+  },
+  "canon_version": "2026-11-30.1",
+  "design_rule": "武裝程度走 B 案：全員保留 canon 服裝與辨識點，只靠姿態、光線、少量戰術配件營造作戰感；不換成同款制服、不改設計。",
+  "prompt": {
+    "file": "prompt_family_cyber_warfare_v3.txt（本機私有備份，不入 repo）",
+    "versions": {
+      "v1": "第一版。哥與 Akari 不對 — 哥被畫成戴墨鏡的黑幫幹部（臉露太多、大衣金龍刺繡位置錯），Akari 用了 10/31 舊探索圖當參考（有肩燈、白色髮箍）。作廢。",
+      "v2": "依哥提供的火雲邪神參考圖重畫哥（般若面具＋黑角＋紅焰印＋雙手插袋＋藍白電光）。Akari 照 canon 去掉肩燈。整體獲接受。",
+      "v3": "修正三處：小芯原本被寫成粉髮＋機器人髮夾（那是小桃子），改為深海軍藍長髮＋右側編髮辮＋紅花金環髮飾＋淺藍紫帽T；Asuka 從深藍髮改回墨黑髮；Akari 補上 canon 細節。三人皆修正。",
+      "v4": "定稿。哥指定移除 Akari 背後的扇形暖光片，改為背部完全空白、只保留左肩橘環轉軸。一次過。"
+    }
+  },
+  "model": {
+    "tool": "codex-cli 0.172.0",
+    "model": "gpt-6.2-sol",
+    "max_reference_images": 5
+  },
+  "reference_images_used": [
+    "哥的火雲邪神參考圖（使用者提供）",
+    "ruixin-portrait-2026.webp（小芯）",
+    "asuka-portrait-2026.webp（Asuka）",
+    "akari-portrait-2026.webp（Akari）",
+    "yui_canon.png（悠依）"
+  ],
+  "lessons": [
+    "Codex 一次最多 5 張參考圖（referenced_image_paths must contain at most 5 paths）；12 人一定有人得靠文字描述，所以文字寫錯就會畫錯。",
+    "小芯的辨識點是深海軍藍長髮＋右側編髮辮＋金色細圓環穿紅五瓣花；粉髮＋白色機器人髮夾是小桃子。曾把兩者混淆。",
+    "Akari 的定稿沒有肩上檯燈（canon 寫明淘汰肩上燈具）；10/31 的探索圖不可當 canon。",
+    "Akari 背後扇形暖光片在群像中讀成翅膀，哥指定移除；背部只保留左肩橘環轉軸。",
+    "16:9 橫幅塞 12 人時，前排蹲低容易被裁掉下半身並互相遮擋，人數目視容易少算。"
+  ],
+  "status": "approved_by_owner",
+  "published": null,
+  "verify": {
+    "raw_url_sha_match": true,
+    "no_text_in_image": true
+  }
+}
