@@ -213,6 +213,12 @@ button, a { -webkit-tap-highlight-color: transparent; }
    AFTER the two rules above. Verified by computed style, not by reading. */
 .member-card > p.member-relation { display: block; margin: 14px 0 0; color: var(--muted); font-size: 12px; line-height: 1.6; line-break: strict; }
 .member-role { margin-top: auto; color: var(--accent); font-size: 9px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+/* Advisors (2026-11-17): same card as the family, copper group marker. */
+.advisors-section { border-top: 1px solid rgba(255,255,255,.055); }
+.advisors-section .section-heading h2 span { color: transparent; background: linear-gradient(90deg, #e3a072, #f3d2b3); background-clip: text; -webkit-background-clip: text; }
+.advisors-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.advisor-card { border-color: rgba(214, 140, 92, .32); }
+.advisor-card .member-kicker { padding: 4px 8px; border: 1px solid rgba(214, 140, 92, .45); border-radius: 999px; color: #e9b48c; }
 .member-toggle { position: relative; z-index: 1; display: inline-flex; align-items: center; justify-content: center; width: 100%; min-height: 36px; margin-top: 14px; padding: 8px 12px; border: 1px solid color-mix(in srgb, var(--accent) 32%, transparent); border-radius: 10px; color: var(--accent); background: color-mix(in srgb, var(--accent) 8%, transparent); font: 800 10px/1 Inter, sans-serif; cursor: pointer; }
 .member-toggle:hover { background: color-mix(in srgb, var(--accent) 14%, transparent); }
 
@@ -367,6 +373,12 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .note-card > p:not(.note-kicker) { max-width: 760px; color: var(--muted); }
 .note-link { display: inline-flex; margin-top: 14px; color: var(--cyan); font-size: 12px; font-weight: 850; letter-spacing: .04em; text-decoration: none; }
 .note-link:hover { color: #fff; }
+.note-card-compact { min-height: 0; padding: 24px; }
+.note-card-compact .note-kicker { margin-top: 22px; }
+.note-card-compact h3 { font-size: clamp(19px, 1.8vw, 23px); line-height: 1.25; letter-spacing: -.02em; }
+.note-card-compact h3 a { color: inherit; text-decoration: none; }
+.note-card-compact h3 a:hover { color: var(--cyan); }
+.note-card-compact > p:not(.note-kicker) { margin: 0; font-size: 14px; }
 .notes-footer { display: flex; align-items: center; justify-content: space-between; gap: 24px; margin-top: 18px; padding: 18px 20px; border-top: 1px solid var(--line); color: var(--dim); font-size: 9px; font-weight: 800; letter-spacing: .12em; }
 .notes-footer a { color: var(--cyan); font-size: 11px; text-decoration: none; }
 
@@ -406,10 +418,29 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .field-note-body .physical-world-note { margin-top: 42px; color: var(--text); font-weight: 700; }
 .field-note-hero { overflow: hidden; max-width: 480px; margin: 34px auto; border: 1px solid var(--line); border-radius: 18px; background: var(--panel); }
 .field-note-hero img { display: block; width: 100%; height: auto; }
+.field-note-hero-wide { max-width: 650px; }
 .field-note-hero figcaption, .field-note-photo-grid figcaption { padding: 11px 14px; color: var(--dim); font-size: 10px; line-height: 1.5; }
 .field-note-photo-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; max-width: 640px; margin: 34px auto; }
 .field-note-photo-grid figure { overflow: hidden; margin: 0; border: 1px solid var(--line); border-radius: 16px; background: var(--panel); }
 .field-note-photo-grid img { display: block; width: 100%; height: auto; }
+.field-note-body ul { margin: 0 0 18px; padding-left: 1.2em; color: var(--muted); font-size: 16px; }
+.field-note-body li { margin: 0 0 10px; }
+.field-note-body li strong { color: #fff; }
+/* Collaboration diagram (Note 005): HTML, so the text stays readable on phones. */
+.collab-diagram { margin: 34px 0; padding: 18px; border: 1px solid var(--line); border-radius: 20px; background: rgba(9,7,17,.6); }
+.cd-top { margin-bottom: 14px; padding: 10px 14px; border: 1px solid rgba(110,231,242,.35); border-radius: 12px; color: #fff; background: rgba(110,231,242,.06); font-size: 14px; font-weight: 800; text-align: center; }
+.cd-row { display: grid; grid-template-columns: 1fr 28px 1.25fr 28px 1fr; align-items: stretch; }
+.cd-arrow { display: grid; place-items: center; color: var(--dim); font-size: 18px; }
+.cd-box { padding: 14px; border: 1px solid var(--line); border-radius: 14px; background: rgba(255,255,255,.025); }
+.cd-box h4 { margin: 0 0 4px; color: #fff; font-size: 14px; }
+.cd-box .cd-sub { margin: 0 0 10px; color: var(--dim); font-size: 11.5px; line-height: 1.45; }
+.cd-box ul { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; padding: 0; list-style: none; font-size: 12px; }
+.cd-box li { margin: 0; padding: 4px 8px; border: 1px solid var(--line); border-radius: 999px; color: var(--text); }
+.cd-advisors { border-color: rgba(214,140,92,.4); }
+.cd-advisors li { border-color: rgba(214,140,92,.45); color: #f0c6a6; }
+.cd-system { border-color: rgba(110,231,242,.45); background: rgba(110,231,242,.05); }
+.cd-system li { border-color: rgba(110,231,242,.35); color: var(--cyan); font-weight: 700; }
+.collab-diagram figcaption { margin-top: 12px; color: var(--dim); font-size: 10px; line-height: 1.5; }
 .field-note-source-link { display: inline-flex; align-items: center; margin-top: 18px; color: var(--cyan); font-size: 12px; font-weight: 800; letter-spacing: .03em; text-decoration: none; }
 .field-note-source-link:hover { color: #fff; }
 .field-note-body .field-note-release { margin: 26px 0 0; padding-top: 16px; border-top: 1px solid var(--line); color: var(--dim); font-size: 12px; }  /* specificity must beat .field-note-body p (0,1,1) */
@@ -516,6 +547,7 @@ body.image-lightbox-open { overflow: hidden; }
    .case-card / .link-person rendered violet regardless of their class. */
 .accent-amber { --accent: #e5b86e; }.accent-pink { --accent: #ff8dbf; }.accent-lilac { --accent: #b99cff; }.accent-silver { --accent: #d7d4ec; }
 .accent-gold { --accent: #f1cc72; }.accent-blue { --accent: #76a9ff; }.accent-cyan { --accent: #62d8e7; }.accent-moon { --accent: #91a7c5; }
+.accent-copper { --accent: #d99a6c; }.accent-moonlight { --accent: #a9c2e6; }.accent-terracotta { --accent: #e3825d; }
 
 @media (max-width: 1000px) {
   .hero-update-top { display: inline-flex; }
@@ -545,6 +577,8 @@ body.image-lightbox-open { overflow: hidden; }
 }
 
 @media (max-width: 760px) {
+  .cd-row { grid-template-columns: 1fr; gap: 0; }
+  .cd-arrow { height: 26px; transform: rotate(90deg); }
   .section-space { padding-top: 82px; padding-bottom: 82px; }
   .section-heading-row { display: block; }
   .section-heading-row .section-intro { margin-top: 20px; }

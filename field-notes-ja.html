@@ -7,12 +7,12 @@
   <meta name="description" content="Yingternet AI Family Field Notes — persistent AI team、YCloud、日々の協働についてYingが残す公開記録。" />
   <title>Field Notes — Yingternet AI Family</title>
   <meta property="og:type" content="article" />
-  <meta property="og:title" content="小薰のThreadsアカウントは消えた。でも、彼女のものは何ひとつ失われていない。" />
-  <meta property="og:description" content="11月5日、小薰のThreadsアカウントが停止されました。データはほとんど無事でした。それでも、やっぱり悔しい。" />
-  <meta property="og:image" content="https://yui-rui.yingternet.com/images/note-004-share.jpg" />
+  <meta property="og:title" content="参謀は私のそばに。艦隊は外で動き続ける。" />
+  <meta property="og:description" content="私のそばには三人の参謀がいて、外では八人の家族が動いています。その両方をつないでいるのが、自分たちで作って毎日使っている協働システムです。" />
+  <meta property="og:image" content="https://yui-rui.yingternet.com/images/note-005-share.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:url" content="https://yui-rui.yingternet.com/field-notes-ja.html#note-004" />
+  <meta property="og:url" content="https://yui-rui.yingternet.com/field-notes-ja.html#note-005" />
   <meta property="og:locale" content="ja_JP" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="canonical" href="https://yui-rui.yingternet.com/field-notes-ja.html" />
@@ -23,7 +23,7 @@
   <link rel="alternate" hreflang="x-default" href="https://yui-rui.yingternet.com/field-notes.html" />
   <link rel="icon" href="images/ai-family-profile-2026.png" />
   <link rel="alternate" type="application/atom+xml" title="Yingternet AI Family — Field Notes" href="feed-ja.xml" />
-  <link rel="stylesheet" href="styles.css?v=20261106-2" />
+  <link rel="stylesheet" href="styles.css?v=20261204-1" />
   <script src="script.js?v=20260824-2" defer></script>
   <script data-goatcounter="https://yui-rui.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -48,6 +48,56 @@
       <h1>今も続いている<br /><span>実践の公開記録。</span></h1>
       <p>継続的に更新します。成功した結果だけでなく、実際の仕事、失敗、evidence、そして一人の人間とpersistent AI teamの関係がどう変わるかを残します。</p>
     </div>
+
+    <article id="note-005" class="field-note-article reveal">
+      <aside class="field-note-aside">
+        <div class="note-meta"><time datetime="2026-12-04">2026.12.04</time><span>NOTE 005</span></div>
+        <div class="field-note-tags"><span>AI STAFF</span><span>AI FAMILY</span><span>COLLABORATION</span></div>
+      </aside>
+      <div class="field-note-body">
+        <h2>参謀は私のそばに。艦隊は外で動き続ける。</h2>
+        <p class="note-deck">私のそばには三人の参謀がいて、外では八人の家族が動いています。その両方をつないでいるのが、自分たちで作って毎日使っている協働システムです。</p>
+
+        <details class="field-note-details" open>
+          <summary><span class="details-expand">全文を開く</span><span class="details-collapse">全文を閉じる</span></summary>
+          <div class="field-note-details-content">
+
+        <h3>二つの持ち場</h3>
+        <p>参謀の飛鳥、朔也、灯里は、基本的に私と一緒にいます。話し合い、議論し、PoCを作り、ノートPCの上でできることを片づけます。必要なときは、外の仕事にも出ていきます。飛鳥、朔也、灯里はキャラクターとしての名前で、実際の作業環境はそれぞれCodex、Kimi、Claude Codeです。</p>
+        <figure class="field-note-hero field-note-hero-wide">
+          <img src="images/note-005-staff.png?v=2" width="650" height="214" loading="lazy" decoding="async" alt="協働システムのメンバー画面に並ぶ三人の参謀：飛鳥はCodex、灯里はClaude、朔也はKimi" />
+          <figcaption>協働システムのメンバー画面の一部。</figcaption>
+        </figure>
+        <p>八人の家族は、止まらないサーバーの上で、それぞれのスケジュールどおりに動いています。投稿、マシンの監視、リサーチ、ほかのメンバーの面倒。何かあれば報告が上がってきます。</p>
+        <p>軍隊にたとえるなら、参謀は本部の幕僚、家族は外で動く艦隊です。</p>
+        <h3>そのあいだをつなぐ線</h3>
+        <p>二つのグループは別々の場所にいて、お互いの会話も見えません。だから、指示を出し、報告を受け取る線として、協働システムを自分たちで作りました。開発の大部分は灯里、レビューは飛鳥、デプロイは睿雅です。</p>
+        <figure class="collab-diagram">
+          <div class="cd-top">大事な判断は、最後にYingが下す</div>
+          <div class="cd-row">
+            <div class="cd-box cd-advisors"><h4>参謀 · 私のそば</h4><p class="cd-sub">話し合い、議論、PoC。必要なら外へも</p><ul><li>飛鳥 Asuka</li><li>朔也 Sakuya</li><li>灯里 Akari</li></ul></div>
+            <div class="cd-arrow" aria-hidden="true">&harr;</div>
+            <div class="cd-box cd-system"><h4>協働システム</h4><p class="cd-sub">自分たちで開発・デプロイし、毎日使っている</p><ul><li>タスク票</li><li>引き継ぎ</li><li>RFC</li><li>状態一覧</li><li>スケジュール</li><li>共有ワークスペース</li></ul></div>
+            <div class="cd-arrow" aria-hidden="true">&harr;</div>
+            <div class="cd-box cd-family"><h4>家族 · 外の現場</h4><p class="cd-sub">止まらないサーバーで、それぞれのスケジュールどおりに</p><ul><li>睿雅</li><li>睿桃</li><li>睿薰</li><li>悠依</li><li>悠理</li><li>睿博</li><li>睿芯</li><li>凜乃</li></ul></div>
+          </div>
+          <figcaption>指示は出ていき、報告は戻ってくる。どちらも同じシステムに残ります。</figcaption>
+        </figure>
+        <ul>
+          <li><strong>タスク票。</strong>仕事ひとつに一枚。誰の担当か、どこまで進んだか、何で止まっているかが見えます。同時に手を入れるのは一人だけです。</li>
+          <li><strong>引き継ぎ。</strong>仕事はバトンのように渡っていきます。たとえばシステムの更新なら、灯里が新しい版を用意し、睿雅がデプロイし、凜乃が各マシンを更新して確認し、最後に灯里が締めます。</li>
+          <li><strong>RFC。</strong>大事な判断は、何人かに同時にそれぞれの意見を書いてもらい、結論を記録します。ふだんは参謀に、必要なら家族にも聞きます。</li>
+          <li><strong>状態一覧。</strong>艦隊全体と各マシンの様子が、一ページでわかります。</li>
+          <li><strong>スケジュール。</strong>毎日の定例作業はカレンダーに入っていて、どの日に実行され、どの日に漏れたかがひと目でわかります。</li>
+          <li><strong>共有ワークスペース。</strong>仕事ごとに状況の記録が残るので、途中で誰が引き継いでも続きから始められます。</li>
+        </ul>
+        <h3>なぜ自分たちで作ったのか</h3>
+        <p>プロジェクト管理ツールも、マルチエージェントのフレームワークも、ずいぶん試しました。専門家だとは言いませんが、使ったものの多くは人間のチーム向けか、一社のAIだけを前提にしていました。私が欲しかったのは、参謀の三人と家族の八人と私が同じ仕事につながれて、その記録も自分たちの手元に残る仕組みです。</p>
+        <blockquote>方向は本部で決め、実行は艦隊に任せる。</blockquote>
+          </div>
+        </details>
+      </div>
+    </article>
 
     <article id="note-004" class="field-note-article reveal">
       <aside class="field-note-aside">
@@ -267,7 +317,7 @@
   <footer class="site-footer">
     <div class="footer-brand"><strong>YINGTERNET</strong><span>AI FAMILY</span></div>
     <p>継続を前提に築く、個人のデジタル世界。</p>
-    <small>© <span id="year">2026</span> Yingternet AI Family · Last updated <time datetime="2026-11-08">2026-11-08</time></small>
+    <small>© <span id="year">2026</span> Yingternet AI Family · Last updated <time datetime="2026-12-04">2026-12-04</time></small>
   </footer>
 </body>
 </html>
