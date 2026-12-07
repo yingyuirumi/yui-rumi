@@ -17,6 +17,11 @@
     "bsky": {
       "status": "ok",
       "rkey": "3n434z3olzs24"
+    },
+    "threads": {
+      "status": "ok",
+      "url": "https://www.threads.com/@ying.yui.rumi/post/DgpOOssko-M",
+      "id": "18029284883926999"
     }
   }
 }
