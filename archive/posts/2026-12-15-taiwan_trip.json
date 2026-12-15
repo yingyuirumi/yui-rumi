@@ -20,17 +20,24 @@
     },
     "threads": {
       "status": "ok",
-      "url": "https://www.threads.com/@ying.yui.rumi/post/Dg9QrsaEp5P",
-      "id": "18613196749064823"
+      "url": "https://www.threads.com/@ying.yui.rumi/post/Dg9QrsaEp5P"
     },
     "x": {
       "status": "ok",
-      "url": "https://x.com/Yuirumi_/status/2132706984432705775"
+      "permalink": "https://x.com/Yuirumi_/status/<id 見本機 manifest_taiwan_trip_20261215.json>"
     },
     "ig": {
       "status": "ok",
-      "url": "https://www.instagram.com/p/Dg9QufeEqAD/",
-      "id": "17920720461495096"
+      "url": "https://www.instagram.com/p/Dg9QufeEqAD/"
+    }
+  },
+  "alt": "機場大廳裡九個人帶著行李站著：棕髮女子低頭看手上的機票，粉紅短髮女孩坐在行李箱上轉頭跟紫髮姊姊說話，銀藍短髮的女孩跪在前排中間望著遠處，金髮女孩低頭看平板，深藍長髮女孩側頭看身旁的男孩，最後面銀白長髮穿黑衣的女生一個人站在最右邊望向旁邊，戴眼鏡的黑髮男子站在後方正中間微笑。背景是明亮的玻璃帷幕與模糊的航班資訊顯示板。",
+  "illustrated_moment": "出發的那一秒：行李都收好了、人也都到了，還沒有人往登機門移動。九個人在同一個機場大廳裡各自做自己的事，只有哥看著鏡頭。",
+  "prompt": {
+    "file": "prompt_yui_taiwan_trip_v2.txt",
+    "versions": {
+      "v1": "手在膝蓋前交疊→兩手都畫壞",
+      "v2": "兩臂收到背後→通過"
     }
   }
 }
