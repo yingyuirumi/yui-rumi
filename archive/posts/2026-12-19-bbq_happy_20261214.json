@@ -21,6 +21,10 @@
     "bsky": {
       "status": "ok",
       "rkey": "testref"
+    },
+    "threads": {
+      "status": "ok",
+      "url": "testref"
     }
   }
 }
