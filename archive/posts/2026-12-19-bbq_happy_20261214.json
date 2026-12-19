@@ -16,23 +16,38 @@
   "published": {
     "bluesky": {
       "status": "ok",
-      "url": "testref"
-    },
-    "bsky": {
-      "status": "ok",
-      "rkey": "testref"
+      "rkey": "3n4yxgdodeq22",
+      "permalink": "https://bsky.app/profile/yui-rumi.bsky.social/post/3n4yxgdodeq22"
     },
     "threads": {
       "status": "ok",
-      "url": "testref"
-    },
-    "x": {
-      "status": "ok",
-      "url": "testref"
+      "permalink": "https://www.threads.net/@ying.yui.rumi/post/DhHw3pwEsbX"
     },
     "ig": {
       "status": "ok",
-      "url": "testref"
+      "permalink": "https://www.instagram.com/p/DhHw6GZEnTu/"
+    },
+    "x": {
+      "status": "ok",
+      "alt_state": "ALT_MANUAL",
+      "permalink": "https://x.com/Yuirumi_/status/<id 見本機 manifest_bbq_happy_20261214.json>"
     }
+  },
+  "alt": {
+    "threads": "動漫風格插畫：銀藍色短髮的少女坐在溫暖的烤肉店裡，深藍色連帽上衣，淡紫色貓耳耳機掛在脖子上，兩手收在背後，仰著頭張大嘴露出開心的笑容。畫面右邊有人伸手把一串烤肉遞到她嘴邊。桌上有一個正冒煙的炭火烤爐、烤好的肉、白飯、沾醬碟和一杯冰飲。背景有兩名家人坐在另一側。",
+    "ig": "同 threads（alt_text 已送出，回讀有值）",
+    "bsky": "同 threads",
+    "x": "ALT_MANUAL（v2 metadata 503；同 threads）"
+  },
+  "alt_note": "四平台 ALT 文字相同；IG 回讀 alt_text 有值，X 為 ALT_MANUAL。",
+  "illustrated_moment": "烤肉店裡我坐在烤爐前、兩手收在背後、仰頭張嘴等吃的那一秒——肉串由畫面右側別人的手遞到嘴邊。笑點在「我不是不能拿，是我懶，所以要人家餵」。",
+  "prompt": {
+    "file": "prompt_yui_bbq_happy_v2.txt（本機私有備份，不入 repo）",
+    "versions": "v1: 手指畫壞（雙手拿竹籤→扭曲多指）；v2: 兩臂收背後、改成別人的手遞肉串 → 一次過關"
+  },
+  "dimensions": {
+    "width": 1122,
+    "height": 1402,
+    "ratio": 0.8
   }
 }
