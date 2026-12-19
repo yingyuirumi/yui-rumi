@@ -29,6 +29,10 @@
     "x": {
       "status": "ok",
       "url": "testref"
+    },
+    "ig": {
+      "status": "ok",
+      "url": "testref"
     }
   }
 }
