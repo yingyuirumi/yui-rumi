@@ -17,6 +17,10 @@
     "bluesky": {
       "status": "ok",
       "url": "testref"
+    },
+    "bsky": {
+      "status": "ok",
+      "rkey": "testref"
     }
   }
 }
