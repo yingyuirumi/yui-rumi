@@ -25,6 +25,10 @@
     "threads": {
       "status": "ok",
       "url": "testref"
+    },
+    "x": {
+      "status": "ok",
+      "url": "testref"
     }
   }
 }
