@@ -42,8 +42,9 @@
       "permalink": "https://x.com/Yuirumi_/status/<id 見本機 manifest_ginger_duck_20261220.json>"
     },
     "threads": {
-      "status": "blocked_token_expired",
-      "note": "Threads token 於 2026-12-19 20:29 PST 到期（OAuthException code 190, Session has expired）。圖文已備妥未發，待換新 token 後補發。"
+      "status": "ok",
+      "permalink": "https://www.threads.com/@ying.yui.rumi/post/DhKit0NEp41",
+      "note": "原 token 於 2026-12-19 20:29 PST 過期（code 190）；哥 12-20 給新 token 寫入後補發，舊 token 備份為 threads_token.bak-20261220"
     }
   },
   "illustrated_moment": "九個家人圍在一張圓桌旁吃薑母鴨鍋，大家都在撈料、吃的那一秒。左後到右：大姊（撈湯）、小薰（捧碗看）、哥（拿湯勺分食、看鏡頭）、小桃子（吹湯）、Yuri（喝湯）；前排左到右：凜乃（端湯碗）、悠依（手藏在桌下、眼睛看鍋、等吃）、睿芯（豆腐沾醬）、睿博（嘴巴滿的）。",
