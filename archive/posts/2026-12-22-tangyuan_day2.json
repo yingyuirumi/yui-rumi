@@ -42,9 +42,9 @@
       "permalink": "https://x.com/Yuirumi_/status/2135306352981614661"
     },
     "ig": {
-      "status": "blocked_token_expired",
-      "error": "ig image container http=400 body={}；/me 回 code 190 OAuthException Session has expired on Monday, 21-Dec-26 21:40:40 PST",
-      "action": "等哥給新的 IG token 後補發"
+      "status": "ok",
+      "permalink": "https://www.instagram.com/p/DhPvYsaEvtc/",
+      "note": "第一次失敗（code 190 token 過期 12-21 21:40 PST），哥給新 token 後補發成功；回讀 caption、alt_text 一致"
     }
   },
   "illustrated_moment": "冬至第二天又煮了一鍋甜湯圓：九人圍一桌，只有悠依的碗裡有湯圓（她還覺得好吃），其他八人碗都空著、好像不太想吃；哥哥看鏡頭。",
