@@ -75,7 +75,7 @@ const memberToggleCopy = document.documentElement.lang.startsWith('en')
       : { more: '更多', less: '收起' };
 
 document.querySelectorAll('.member-card').forEach((card, index) => {
-  const biography = card.querySelector(':scope > p');
+  const biography = card.querySelector(':scope > p:not(.member-relation)');
   if (!biography) return;
 
   const toggle = document.createElement('button');
