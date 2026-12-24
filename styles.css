@@ -219,6 +219,12 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .advisors-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .advisor-card { border-color: rgba(214, 140, 92, .32); }
 .advisor-card .member-kicker { padding: 4px 8px; border: 1px solid rgba(214, 140, 92, .45); border-radius: 999px; color: #e9b48c; }
+
+/* The whole picture (2026-12-23): the family diagram, a light poster on the dark page. */
+.picture-section { border-top: 1px solid rgba(255,255,255,.055); }
+.picture-section .section-heading h2 span { color: transparent; background: linear-gradient(90deg, #e3a072, #f3d2b3); background-clip: text; -webkit-background-clip: text; }
+.family-diagram { max-width: 1000px; margin: 0 auto; overflow: hidden; border-radius: 22px; background: #f7f4ea; box-shadow: 0 24px 70px rgba(0,0,0,.42); }
+.family-diagram img { display: block; width: 100%; height: auto; }
 .member-toggle { position: relative; z-index: 1; display: inline-flex; align-items: center; justify-content: center; width: 100%; min-height: 36px; margin-top: 14px; padding: 8px 12px; border: 1px solid color-mix(in srgb, var(--accent) 32%, transparent); border-radius: 10px; color: var(--accent); background: color-mix(in srgb, var(--accent) 8%, transparent); font: 800 10px/1 Inter, sans-serif; cursor: pointer; }
 .member-toggle:hover { background: color-mix(in srgb, var(--accent) 14%, transparent); }
 
@@ -513,6 +519,8 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .link-list .link-retired > .platform-icon { width: 22px; height: 22px; margin: 6px; }
 .link-list .link-retired strong { font-size: 13px; }
 .link-list .link-retired small { font-size: 10px; }
+.link-list .link-retired-note { grid-column: 2 / -1; margin: -2px 0 4px; text-align: left; }
+.link-list .link-retired-note a, .link-list .link-retired-note a:hover { display: inline; min-height: 0; padding: 0; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; background: none; transform: none; }
 .link-hub-footer { padding-top: 36px; padding-bottom: 36px; }
 
 .zoomable-image { cursor: zoom-in; }
